@@ -1,0 +1,23 @@
+{
+  "title": "Negative Resolution of Problem 3.3 of Rafael López (arXiv:2505.01143v1)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) formalization resolving *Problem 3.3 [3\\]* of Rafael López, Open problems on compact constant mean curvature surfaces with boundary (arXiv:2505.01143v1, May 2025; Contemporary Mathematics*, Vol. 821, AMS, 2025, pp. 105–118).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2505.01143",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
