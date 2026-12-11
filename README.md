@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4718](https://img.shields.io/badge/unsolved--science-PR%20%234718-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4718)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990828.svg)](https://doi.org/10.5281/zenodo.24990828)
+[![Verify Lean 4](https://github.com/sntntHb/cmc-slab-plateau-counterexample-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/cmc-slab-plateau-counterexample-lean4/actions/workflows/verify.yml)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization resolving **Problem 3.3 [3\*]** of Rafael López, *Open problems on compact constant mean curvature surfaces with boundary* (`arXiv:2505.01143v1`, May 2025; *Contemporary Mathematics*, Vol. 821, AMS, 2025, pp. 105–118).
 
